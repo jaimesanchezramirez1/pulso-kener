@@ -1,0 +1,57 @@
+name: Audio de noticias rápidas
+
+# El sitio pulso.kener.com.mx no se publica desde GitHub (el index.html se copia a mano al
+# servidor de Kener). Este workflow solo genera el MP3 de "Noticias rápidas" y la página
+# /escucha, y los guarda en el repositorio para copiarlos junto con la edición.
+on:
+  push:
+    branches: [main, audio-noticias-rapidas]
+    paths:
+      - "_audio/**"
+      - "_fuente/generar-audio.py"
+      - "_fuente/escucha-plantilla.html"
+      - ".github/workflows/audio.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generar el audio de noticias rápidas (si falta)
+        id: audio
+        continue-on-error: true
+        run: |
+          # El guion lo escribe la edición semanal en _audio/guion-ed-XX.json. Si su MP3 todavía
+          # no existe (o el guion cambió), se genera aquí con voces neuronales en español de México
+          # y se guarda en el repositorio.
+          GUION=$(ls _audio/guion-ed-*.json 2>/dev/null | sort | tail -1)
+          [ -n "$GUION" ] || { echo "Sin guion de audio"; exit 0; }
+          ED=$(basename "$GUION" .json | sed 's/guion-ed-//')
+          MP3="audio/pulsokener-ed-$ED.mp3"
+          if [ -f "$MP3" ] && [ -z "$(git log -1 --format=%H "$MP3" | xargs -I{} git diff --name-only {} HEAD -- "$GUION" _fuente/generar-audio.py _fuente/escucha-plantilla.html)" ]; then
+            echo "El audio de la Ed. $ED ya existe y está al día"; exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q "edge-tts==7.*"
+          python3 _fuente/generar-audio.py "$GUION"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add audio/ escucha/
+          git diff --cached --quiet && exit 0
+          git commit -m "Audio: noticias rápidas Ed. $ED"
+          git push
+
+      - name: Avisar si el audio falló
+        if: steps.audio.outcome == 'failure'
+        run: echo "::warning::No se pudo generar el audio de noticias rápidas; queda el audio anterior."

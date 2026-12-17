@@ -1,0 +1,166 @@
+{
+  "edicion": "06",
+  "semana": "7 al 13 de diciembre de 2026",
+  "titulo": "Noticias rápidas · Ed. 06 · 7 – 13 dic 2026",
+  "resumen": "Adeudos de unos $14,000 millones a farmacéuticas, un mercado ilegal de medicinas de más de $38,500 millones al año y 18 mil recetas incompletas al día en el IMSS, en menos de 5 minutos.",
+  "voces": {
+    "C": "es-MX-DaliaNeural",
+    "A": "es-MX-JorgeNeural"
+  },
+  "bloques": [
+    [
+      "Apertura",
+      [
+        [
+          "C",
+          "Hola, esto es Pulso Kener, noticias rápidas. La semana del sector salud, del siete al trece de diciembre, en menos de cinco minutos."
+        ],
+        [
+          "A",
+          "Lo esencial, con nuestra lectura para Kener. Las notas completas están en pulso punto kener punto com punto eme equis."
+        ]
+      ]
+    ],
+    [
+      "Lo que tienes que saber",
+      [
+        [
+          "C",
+          "Empezamos por lo malo. Canifarma estima que el gobierno le debe cerca de catorce mil millones de pesos a la industria, sobre todo el Imss Bienestar. Amelaf advierte que entregar sin cobrar no es sostenible."
+        ],
+        [
+          "A",
+          "Los contratos de dos mil veintisiete arrancan en enero con ese saldo encima. Hay que tener al día la cartera por institución."
+        ],
+        [
+          "C",
+          "Además, El Imparcial calcula que el mercado ilegal de medicamentos supera los treinta y ocho mil quinientos millones de pesos al año. Las alertas de Cofepris por robo pasaron de dos a quince en un año."
+        ],
+        [
+          "A",
+          "Para un fabricante de inyectables, la defensa es la trazabilidad por lote, desde la planta de Toluca hasta el cliente."
+        ],
+        [
+          "C",
+          "Y en el Seguro Social, el noventa y siete por ciento de las recetas sale completo: unas dieciocho mil quedan incompletas cada día."
+        ],
+        [
+          "A",
+          "Ese será el termómetro con el que juzgue a sus proveedores."
+        ]
+      ]
+    ],
+    [
+      "Compras de gobierno",
+      [
+        [
+          "C",
+          "En compras de gobierno, Salud declaró inhábiles los días del veintiuno al treinta y uno de diciembre, pero las contrataciones siguen corriendo."
+        ],
+        [
+          "A",
+          "Así que el fallo de la licitación complementaria de Birmex, el veintitrés de diciembre, sigue en pie."
+        ],
+        [
+          "C",
+          "Sobre el contrato de máquinas dispensadoras de Birmex con Medical Life, las fuentes no coinciden: El Imparcial dice hasta mil doscientos cuarenta y nueve millones de pesos; El CEO, hasta mil cuatrocientos cuarenta y nueve millones."
+        ],
+        [
+          "A",
+          "Son medicamentos orales, fuera de nuestro portafolio, pero muestran que Birmex ya compra el servicio completo en un solo contrato."
+        ]
+      ]
+    ],
+    [
+      "Kener en compras públicas",
+      [
+        [
+          "C",
+          "En Kener en compras públicas, las adjudicaciones siguen pendientes de consulta manual."
+        ],
+        [
+          "A",
+          "Es el único dato firme que tendremos antes de enero."
+        ]
+      ]
+    ],
+    [
+      "Regulatorio",
+      [
+        [
+          "C",
+          "En regulación, Cofepris mantiene un aviso por la venta en línea del antirretroviral Biktarvy, con lotes destinados al sector público. Y siguen sin publicarse las cuotas del próximo año para registro y licencia."
+        ],
+        [
+          "A",
+          "No es falsificación, es desvío. Importa tener claras las actas de entrega a cada institución."
+        ]
+      ]
+    ],
+    [
+      "Sistema público de salud",
+      [
+        [
+          "C",
+          "En el sistema público, el Seguro Social anunció veintiún hospitales nuevos en dos años. En Veracruz, el Imss Bienestar espera cerrar el año con ochenta por ciento de abasto. Y hasta el diecinueve de diciembre está abierto el registro para la credencial del Servicio Universal de Salud."
+        ],
+        [
+          "A",
+          "Más quirófanos significan más demanda de inyectables. Y el Imss Bienestar sigue siendo el cliente con más riesgo de pago."
+        ]
+      ]
+    ],
+    [
+      "Cámaras y competidores",
+      [
+        [
+          "C",
+          "Entre cámaras y competidores, sobre el mercado ilegal, Canifarma lo ubica en dos punto ocho por ciento de las piezas, y Unefarm, en seis por ciento de las ventas. Miden cosas distintas."
+        ],
+        [
+          "A",
+          "Kener es socio de Amelaf: si la cámara arma una postura sobre pagos, conviene participar."
+        ]
+      ]
+    ],
+    [
+      "Mundo",
+      [
+        [
+          "C",
+          "En el mundo, desde el siete de diciembre la agencia de medicamentos de Estados Unidos revisa primero los genéricos fabricados allá. Los importados siguen sin arancel, aunque hay uno anunciado para agosto de dos mil veintiocho."
+        ],
+        [
+          "A",
+          "Para exportar genéricos, un fabricante mexicano tendría revisiones más lentas que sus rivales locales."
+        ]
+      ]
+    ],
+    [
+      "Agenda",
+      [
+        [
+          "C",
+          "En la agenda: el veintitrés de diciembre, fallo de la complementaria de Birmex. El primero de enero entran en vigor el presupuesto, las nuevas cuotas de Cofepris y el Servicio Universal de Salud."
+        ],
+        [
+          "A",
+          "Y en enero arrancan los contratos de la compra consolidada."
+        ]
+      ]
+    ],
+    [
+      "Cierre",
+      [
+        [
+          "C",
+          "Eso fue Pulso Kener, noticias rápidas. El próximo lunes veintiuno de diciembre llega la edición siete."
+        ],
+        [
+          "A",
+          "Las notas completas, con sus fuentes, están en pulso punto kener punto com punto eme equis. Si le sirvió, compártalo. Hasta la próxima semana."
+        ]
+      ]
+    ]
+  ]
+}
