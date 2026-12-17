@@ -1,0 +1,51 @@
+{
+  "edicion": "06",
+  "semana": "7 al 13 de diciembre de 2026",
+  "titulo": "Noticias rápidas · Ed. 06 · 7 – 13 dic 2026",
+  "resumen": "Adeudos de unos $14,000 millones a farmacéuticas, un mercado ilegal de medicinas de más de $38,500 millones al año y 18 mil recetas incompletas al día en el IMSS, en menos de 5 minutos.",
+  "archivo": "/audio/pulsokener-ed-06.mp3",
+  "duracion": 248.6,
+  "bytes": 2984155,
+  "capitulos": [
+    {
+      "bloque": "Apertura",
+      "inicio": 1.0
+    },
+    {
+      "bloque": "Lo que tienes que saber",
+      "inicio": 20.5
+    },
+    {
+      "bloque": "Compras de gobierno",
+      "inicio": 75.1
+    },
+    {
+      "bloque": "Kener en compras públicas",
+      "inicio": 112.7
+    },
+    {
+      "bloque": "Regulatorio",
+      "inicio": 123.1
+    },
+    {
+      "bloque": "Sistema público de salud",
+      "inicio": 144.1
+    },
+    {
+      "bloque": "Cámaras y competidores",
+      "inicio": 170.5
+    },
+    {
+      "bloque": "Mundo",
+      "inicio": 190.2
+    },
+    {
+      "bloque": "Agenda",
+      "inicio": 211.4
+    },
+    {
+      "bloque": "Cierre",
+      "inicio": 228.5
+    }
+  ]
+}
